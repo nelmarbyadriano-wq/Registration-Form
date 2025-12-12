@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header class="card-header">
+        <h1>Registration Form</h1>
+      </header>
+ 
+      <form class="card-body" autocomplete="off" novalidate>
+        <div class="row two-cols">
+          <label class="field">
+            <span class="label-text">First Name</span>
+            <input type="text" name="first" />
+          </label>
+ 
+          <label class="field">
+            <span class="label-text">Last Name</span>
+            <input type="text" name="last" />
+          </label>
+        </div>
+ 
+        <label class="field full">
+          <span class="label-text">Email Address</span>
+          <input type="email" name="email" />
+        </label>
+ 
+        <label class="field full">
+          <span class="label-text">Phone</span>
+          <input type="tel" name="phone" />
+        </label>
+ 
+        <div class="row two-cols small-selects">
+          <label class="field">
+            <span class="label-text">City</span>
+            <select name="city">
+              <option>Zambales</option>
+              <option>Manila</option>
+              <option>Cebu</option>
+            </select>
+          </label>
+ 
+          <label class="field">
+            <span class="label-text">Country</span>
+            <select name="country">
+              <option selected>Philippines</option>
+              <option>Alaska</option>
+              <option>London</option>
+            </select>
+          </label>
+        </div>
+ 
+        <div class="action">
+          <button type="submit" class="btn">Get Started</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
